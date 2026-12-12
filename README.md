@@ -6,7 +6,7 @@
 
 ‎Eric He/Him Neufiction ISFP SX2(w1)69 EFLV3344
 
-Cudcomf C+H very enc I dont even care, I am almost always offtab W2I ^~^ Everyone is free to int 
+Cudcomf C+H very enc I dont even care, I am almost always offtab W2I ^~^ Everyone is free to int  
 
 I am Super anxious so iwcaution but I ♡ meeting new people and Making friends, please dont hesitate to talk to me ingame!!!
 
